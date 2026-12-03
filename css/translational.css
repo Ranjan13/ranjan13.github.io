@@ -176,3 +176,14 @@ footer div { display: flex; gap: 24px; }
   .pdf-frame { height: 70vh; }
 }
 @media print { .pdf-frame { display: none; } }
+
+/* Calls to action */
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.summary .cta-row { margin-bottom: 0; }
+.btn { display: inline-block; padding: 9px 18px; border: 1px solid var(--accent); border-radius: 3px; color: var(--accent); font-size: 13px; line-height: 1.5; text-decoration: none; }
+.btn:hover { background: var(--accent); color: white; text-decoration: none; }
+.btn-primary { background: var(--accent); color: white; }
+.btn-primary:hover { background: #1f574a; border-color: #1f574a; }
+.covers { margin: 0 0 22px; padding-left: 20px; color: var(--muted); font-size: 13px; line-height: 1.8; }
+@media (max-width: 700px) { .section-heading .btn { align-self: flex-start; } }
+.summary p a.btn { text-decoration: none; }

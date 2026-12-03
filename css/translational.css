@@ -174,3 +174,4 @@ footer div { display: flex; gap: 24px; }
   .card-grid.two { grid-template-columns: 1fr; }
   .pdf-frame { height: 70vh; }
 }
+@media print { .pdf-frame { display: none; } }

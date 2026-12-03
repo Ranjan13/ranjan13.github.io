@@ -15,6 +15,7 @@ Open http://localhost:8000.
 - `index.html`: profile and photo, research summary, applied research areas, selected Trustworthy AI and Finance publications, student tabs, and a collaborator sidebar. Mentoring and contact details sit within the introduction.
 - `translation.html`: the Translation page, with the embedded `TrustworthyAI-03Dec.pdf` slides and partner and student contact cards.
 - `css/translational.css`: responsive ivory, navy, and teal theme, including the Translation page styles.
+- `fonts/Raleway-Regular.woff2`: self-hosted Raleway Regular (latin subset), the only typeface used.
 - `js/translational.js`: footer year and accessible vertical student tabs with keyboard navigation.
 - Portrait, CV, and thesis PDF. Unused assets from the older theme (vendored jQuery, Font Awesome, legacy stylesheets) have been removed.
 
